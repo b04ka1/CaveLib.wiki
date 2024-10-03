@@ -29,6 +29,6 @@ don't forget that some settings will be in `resources\data\yourmodid\worldgen\bi
 Here is example -
 [test.json](https://github.com/user-attachments/files/17241246/test.json)
 
->More info about this file is available on the Internet
+>More info about this file is available on the internet
 
 It's all
