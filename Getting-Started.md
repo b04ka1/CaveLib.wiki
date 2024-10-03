@@ -1,8 +1,10 @@
 First add the mod as a dependency in `build.gradle`.
 
-    dependencies {
-    implementation fg.deobf("curse.maven:")
-    }
+```gradle
+dependencies {
+  implementation fg.deobf("curse.maven:")
+}
+```
 
 Next, I would recommend creating a class in which all biome properties will be. 
 
