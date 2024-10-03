@@ -7,9 +7,11 @@ public static SurfaceRules.RuleSource createTestRules() {
 }
 ```
 
-To register your surface rule use this `addRule(ResourceKey<Biome> biome, SurfaceRules.RuleSource rule)` method
+To register your surface rule use `addRule(ResourceKey<Biome> biome, SurfaceRules.RuleSource rule)` in your _`init()`_ method
 ```java
-CaveSufraceRules.addRule(TEST, createTestRules());
+public static void init(){
+   CaveSufraceRules.addRule(TEST, createTestRules());
+}
 ```
 
 result:
