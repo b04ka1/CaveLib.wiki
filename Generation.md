@@ -16,10 +16,22 @@ example:
 public static final BiomeGenerationNoiseCondition TEST_CAVES_CONDITION = new BiomeGenerationNoiseCondition.Builder()
         .dimensions(OVERWORLD).distanceFromSpawn(400).continentalness(0.6F, 1F).depth(0.2F, 1F).build();
 ```
- And add condition to your biome
+Add condition to your biome
+
 ```java
 public static void init(){
    BiomeGenerationConfig.addBiome(TEST, BiomeGenerationConfig.PRIMORDIAL_CAVES_CONDITION);
+}
+```
+
+And add your biome to `cave_biomes.json` in `resources\data\cavelib\tags\worldgen\biome`
+
+```json
+{
+  "replace": false,
+  "values": [
+    "yourmodid:test"
+  ]
 }
 ```
 
