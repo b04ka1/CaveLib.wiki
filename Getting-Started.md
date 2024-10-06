@@ -2,7 +2,7 @@ First add the mod as a dependency in `build.gradle`.
 
 ```gradle
 dependencies {
-  implementation "curse.maven:cavelib-1114316:5782597"
+  implementation "curse.maven:cavelib-1114316:5785724"
 }
 ```
 
