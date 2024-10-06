@@ -18,7 +18,7 @@ public class TestBiome {
 }
 ```
 
-and add it to the main class of the mod
+and add it to the `commonSetup` method of the mod
 ```java
 public class ExampleMod{
   private void commonSetup(final FMLCommonSetupEvent event){
