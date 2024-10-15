@@ -1,4 +1,4 @@
-## **Now generation is little bit ustable, because Alex marked current generation as `@Deprecated`**. 
+## **Now generation is little bit unstable, because Alex marked current generation as `@Deprecated`**. 
 And currently its unconfigurable and it have default Alex's Caves settings. But despite this you still can use this generation.
 > You can use ReplaceBiomeEvent for custom generation(More info soon)
 
