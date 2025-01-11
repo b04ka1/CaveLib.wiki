@@ -14,7 +14,7 @@ Create new BiomeGenerationNoiseCondition or you can use built in from Alex's Cav
 example:
 ```java
 public static final BiomeGenerationNoiseCondition TEST_CAVES_CONDITION = new BiomeGenerationNoiseCondition.Builder()
-        .dimensions(OVERWORLD).distanceFromSpawn(400).continentalness(0.6F, 1F).depth(0.2F, 1F).build();
+        .dimensions(LevelStem.OVERWORLD.location().toString()).distanceFromSpawn(400).continentalness(0.6F, 1F).depth(0.2F, 1F).build();
 ```
 Add condition to your biome
 
